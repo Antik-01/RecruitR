@@ -270,7 +270,7 @@ CREATE TABLE applications (
 Edit `backend/src/main/resources/application.properties` if needed:
 ```properties
 spring.datasource.username=root
-spring.datasource.password=root   # change to your password
+spring.datasource.password=****   # change to your password
 ```
 
 ### 3. Run Backend
