@@ -1,0 +1,18 @@
+#!/bin/sh
+# Licensed to the Apache Software Foundation (ASF)
+# Maven Wrapper Script for Unix/macOS
+
+if [ -z "$JAVA_HOME" ] ; then
+  if [ -r /etc/gentoo-release ] ; then
+    JAVA_HOME=$(java-config --jre-home)
+  fi
+fi
+
+if [ -z "$JAVA_HOME" ] ; then
+  if [ -x "/usr/libexec/java_home" ] ; then
+    JAVA_HOME="$(/usr/libexec/java_home)"
+  fi
+fi
+
+exec "$JAVA_HOME/bin/java" \
+  -classpath "$0" org.apache.maven.wrapper.MavenWrapperMain "$@"
